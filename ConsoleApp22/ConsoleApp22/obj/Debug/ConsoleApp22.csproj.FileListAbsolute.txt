@@ -1,0 +1,21 @@
+D:\мдк3курс\ConsoleApp22\ConsoleApp22\bin\Debug\ConsoleApp22.exe.config
+D:\мдк3курс\ConsoleApp22\ConsoleApp22\bin\Debug\ConsoleApp22.exe
+D:\мдк3курс\ConsoleApp22\ConsoleApp22\bin\Debug\ConsoleApp22.pdb
+D:\мдк3курс\ConsoleApp22\ConsoleApp22\obj\Debug\ConsoleApp22.csproj.AssemblyReference.cache
+D:\мдк3курс\ConsoleApp22\ConsoleApp22\obj\Debug\ConsoleApp22.csproj.CoreCompileInputs.cache
+D:\мдк3курс\ConsoleApp22\ConsoleApp22\obj\Debug\ConsoleApp22.exe
+D:\мдк3курс\ConsoleApp22\ConsoleApp22\obj\Debug\ConsoleApp22.pdb
+C:\Users\Space Swing(франкенш\OneDrive\Рабочий стол\Новая папка\Лаба 2\ConsoleApp22\ConsoleApp22\obj\Debug\ConsoleApp22.csproj.AssemblyReference.cache
+C:\Users\Space Swing(франкенш\OneDrive\Рабочий стол\Новая папка\Лаба 2\ConsoleApp22\ConsoleApp22\obj\Debug\ConsoleApp22.csproj.CoreCompileInputs.cache
+C:\Users\Space Swing(франкенш\OneDrive\Рабочий стол\Новая папка\Лаба 2\ConsoleApp22\ConsoleApp22\obj\Debug\ConsoleApp22.exe
+C:\Users\Space Swing(франкенш\OneDrive\Рабочий стол\Новая папка\Лаба 2\ConsoleApp22\ConsoleApp22\obj\Debug\ConsoleApp22.pdb
+C:\Users\Space Swing(франкенш\OneDrive\Рабочий стол\Новая папка\Лаба 2\ConsoleApp22\ConsoleApp22\bin\Debug\ConsoleApp22.exe.config
+C:\Users\Space Swing(франкенш\OneDrive\Рабочий стол\Новая папка\Лаба 2\ConsoleApp22\ConsoleApp22\bin\Debug\ConsoleApp22.exe
+C:\Users\Space Swing(франкенш\OneDrive\Рабочий стол\Новая папка\Лаба 2\ConsoleApp22\ConsoleApp22\bin\Debug\ConsoleApp22.pdb
+D:\мдк3курс\Новая папка\Лаба 2\ConsoleApp22\ConsoleApp22\bin\Debug\ConsoleApp22.exe.config
+D:\мдк3курс\Новая папка\Лаба 2\ConsoleApp22\ConsoleApp22\bin\Debug\ConsoleApp22.exe
+D:\мдк3курс\Новая папка\Лаба 2\ConsoleApp22\ConsoleApp22\bin\Debug\ConsoleApp22.pdb
+D:\мдк3курс\Новая папка\Лаба 2\ConsoleApp22\ConsoleApp22\obj\Debug\ConsoleApp22.csproj.AssemblyReference.cache
+D:\мдк3курс\Новая папка\Лаба 2\ConsoleApp22\ConsoleApp22\obj\Debug\ConsoleApp22.csproj.CoreCompileInputs.cache
+D:\мдк3курс\Новая папка\Лаба 2\ConsoleApp22\ConsoleApp22\obj\Debug\ConsoleApp22.exe
+D:\мдк3курс\Новая папка\Лаба 2\ConsoleApp22\ConsoleApp22\obj\Debug\ConsoleApp22.pdb

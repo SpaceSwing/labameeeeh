@@ -1,0 +1,28 @@
+D:\мдк3курс\ConsoleApp2.1\ConsoleApp2.1\bin\Debug\ConsoleApp2.1.exe.config
+D:\мдк3курс\ConsoleApp2.1\ConsoleApp2.1\bin\Debug\ConsoleApp2.1.exe
+D:\мдк3курс\ConsoleApp2.1\ConsoleApp2.1\bin\Debug\ConsoleApp2.1.pdb
+D:\мдк3курс\ConsoleApp2.1\ConsoleApp2.1\obj\Debug\ConsoleApp2.1.csproj.AssemblyReference.cache
+D:\мдк3курс\ConsoleApp2.1\ConsoleApp2.1\obj\Debug\ConsoleApp2.1.csproj.CoreCompileInputs.cache
+D:\мдк3курс\ConsoleApp2.1\ConsoleApp2.1\obj\Debug\ConsoleApp2.1.exe
+D:\мдк3курс\ConsoleApp2.1\ConsoleApp2.1\obj\Debug\ConsoleApp2.1.pdb
+C:\Users\Space Swing(франкенш\OneDrive\Рабочий стол\Новая папка\Лаба 2\ConsoleApp2.1\ConsoleApp2.1\bin\Debug\ConsoleApp2.1.exe.config
+C:\Users\Space Swing(франкенш\OneDrive\Рабочий стол\Новая папка\Лаба 2\ConsoleApp2.1\ConsoleApp2.1\bin\Debug\ConsoleApp2.1.exe
+C:\Users\Space Swing(франкенш\OneDrive\Рабочий стол\Новая папка\Лаба 2\ConsoleApp2.1\ConsoleApp2.1\bin\Debug\ConsoleApp2.1.pdb
+C:\Users\Space Swing(франкенш\OneDrive\Рабочий стол\Новая папка\Лаба 2\ConsoleApp2.1\ConsoleApp2.1\obj\Debug\ConsoleApp2.1.csproj.AssemblyReference.cache
+C:\Users\Space Swing(франкенш\OneDrive\Рабочий стол\Новая папка\Лаба 2\ConsoleApp2.1\ConsoleApp2.1\obj\Debug\ConsoleApp2.1.csproj.CoreCompileInputs.cache
+C:\Users\Space Swing(франкенш\OneDrive\Рабочий стол\Новая папка\Лаба 2\ConsoleApp2.1\ConsoleApp2.1\obj\Debug\ConsoleApp2.1.exe
+C:\Users\Space Swing(франкенш\OneDrive\Рабочий стол\Новая папка\Лаба 2\ConsoleApp2.1\ConsoleApp2.1\obj\Debug\ConsoleApp2.1.pdb
+E:\мдк3курс\Новая папка\Лаба 2\ConsoleApp2.1\ConsoleApp2.1\bin\Debug\ConsoleApp2.1.exe.config
+E:\мдк3курс\Новая папка\Лаба 2\ConsoleApp2.1\ConsoleApp2.1\bin\Debug\ConsoleApp2.1.exe
+E:\мдк3курс\Новая папка\Лаба 2\ConsoleApp2.1\ConsoleApp2.1\bin\Debug\ConsoleApp2.1.pdb
+E:\мдк3курс\Новая папка\Лаба 2\ConsoleApp2.1\ConsoleApp2.1\obj\Debug\ConsoleApp2.1.csproj.AssemblyReference.cache
+E:\мдк3курс\Новая папка\Лаба 2\ConsoleApp2.1\ConsoleApp2.1\obj\Debug\ConsoleApp2.1.csproj.CoreCompileInputs.cache
+E:\мдк3курс\Новая папка\Лаба 2\ConsoleApp2.1\ConsoleApp2.1\obj\Debug\ConsoleApp2.1.exe
+E:\мдк3курс\Новая папка\Лаба 2\ConsoleApp2.1\ConsoleApp2.1\obj\Debug\ConsoleApp2.1.pdb
+D:\мдк3курс\Новая папка\Лаба 2\ConsoleApp2.1\ConsoleApp2.1\bin\Debug\ConsoleApp2.1.exe.config
+D:\мдк3курс\Новая папка\Лаба 2\ConsoleApp2.1\ConsoleApp2.1\bin\Debug\ConsoleApp2.1.exe
+D:\мдк3курс\Новая папка\Лаба 2\ConsoleApp2.1\ConsoleApp2.1\bin\Debug\ConsoleApp2.1.pdb
+D:\мдк3курс\Новая папка\Лаба 2\ConsoleApp2.1\ConsoleApp2.1\obj\Debug\ConsoleApp2.1.csproj.AssemblyReference.cache
+D:\мдк3курс\Новая папка\Лаба 2\ConsoleApp2.1\ConsoleApp2.1\obj\Debug\ConsoleApp2.1.csproj.CoreCompileInputs.cache
+D:\мдк3курс\Новая папка\Лаба 2\ConsoleApp2.1\ConsoleApp2.1\obj\Debug\ConsoleApp2.1.exe
+D:\мдк3курс\Новая папка\Лаба 2\ConsoleApp2.1\ConsoleApp2.1\obj\Debug\ConsoleApp2.1.pdb
